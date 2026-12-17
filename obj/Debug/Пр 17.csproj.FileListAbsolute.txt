@@ -1,0 +1,7 @@
+C:\Users\razum\source\repos\Пр 17\Пр 17\bin\Debug\Пр 17.exe.config
+C:\Users\razum\source\repos\Пр 17\Пр 17\bin\Debug\Пр 17.exe
+C:\Users\razum\source\repos\Пр 17\Пр 17\bin\Debug\Пр 17.pdb
+C:\Users\razum\source\repos\Пр 17\Пр 17\obj\Debug\Пр 17.csproj.AssemblyReference.cache
+C:\Users\razum\source\repos\Пр 17\Пр 17\obj\Debug\Пр 17.csproj.CoreCompileInputs.cache
+C:\Users\razum\source\repos\Пр 17\Пр 17\obj\Debug\Пр 17.exe
+C:\Users\razum\source\repos\Пр 17\Пр 17\obj\Debug\Пр 17.pdb
