@@ -1,4 +1,9 @@
-﻿using System;
+﻿//***********************************************************
+//* Практическая работа № 17                                *
+//* Выполнил:Разумов М. И., группы 2-ИСП                    *
+//* Задание: составить  программу работы линейного алгоритма*
+//***********************************************************
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -22,7 +27,7 @@ namespace Pr_16
             {
                 Console.WriteLine("Сработал деструктор. Объект будет уничтожен!");
             }
-            public void PrintInfo(int internalMemoryb)//метод для именения данных
+            public void PrintInfo(int internalMemoryb)//метод для изменения данных
             {
                 InternalMemory = internalMemoryb;
             }
@@ -36,13 +41,14 @@ namespace Pr_16
                     Console.WriteLine("Этого очень мало!");
                 else if (InternalMemory >= 1)
                     Console.WriteLine($"Ооооо, этого хватит на долго!");
+                Console.WriteLine("-----------------------------------------");
                 Console.WriteLine("Расчёт памяти");
                 Console.WriteLine($"Перевод из теробайт в гигабайты: {Translation()}");
             }
-        } 
+        }
         class Razshchod : Complex//Наследник
         {
-            public Razshchod (int internalMemory) : base(internalMemory) 
+            public Razshchod(int internalMemory) : base(internalMemory)
             {
                 InternalMemory = internalMemory;//изменение состояния
             }
@@ -59,7 +65,7 @@ namespace Pr_16
                     kelobai = InternalMemory;
                 return kelobai;
             }
-           
+
         }
         static void Main(string[] args)
         {
@@ -69,7 +75,7 @@ namespace Pr_16
             {
                 double inputRepetition = -1;
                 Console.Clear();
-                Console.Title = "Практическая работа № 16";
+                Console.Title = "Практическая работа № 17";
                 Console.WriteLine("Здравствуйте.");
                 Console.Write("Введите сколько у вас внутреней памяти(введите гб или тб!): ");
                 while (inputRepetition < 0)
@@ -85,6 +91,7 @@ namespace Pr_16
                         else
                         {
                             Razshchod numeric = new Razshchod(internalMemoryb);
+                            numeric.PrintInfo(internalMemoryb);
                             numeric.PrintInfo();
                             inputRepetition = 1;
                         }
@@ -94,6 +101,7 @@ namespace Pr_16
                         HandleError(ex);
                     }
                 }
+                Console.WriteLine("-----------------------------------------");
                 Console.WriteLine("Хотите запустить снова?");
                 Console.WriteLine("Если да то введите 0, если нет введите 1 ");
                 int check = -1;
